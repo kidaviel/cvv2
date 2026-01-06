@@ -1,0 +1,37 @@
+.resume-header {
+  display: flex;
+  justify-content: space-between;
+  background-color: rgb(1, 1, 88);
+  color: aliceblue;
+  font-weight: bolder;
+  padding: 1rem;
+}
+
+.education {
+  display: grid;
+  grid-template-columns: 2fr;
+  padding: 1rem;
+}
+
+.education-header {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+}
+.school {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.dates {
+  justify-self: end;
+}
+
+.highlight {
+  grid-column: 1 / -1;
+}
+
+.add-new {
+  grid-column: 1 / -1;
+}
